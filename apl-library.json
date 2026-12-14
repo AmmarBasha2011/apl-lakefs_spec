@@ -1,0 +1,20 @@
+{
+  "name": "lakefs_spec",
+  "package": "lakefs-spec",
+  "version": "1.0.0",
+  "title": "مكتبة lakefs_spec للغة APL",
+  "description": "مكتبة lakefs_spec للغة APL. كلمات عربية للغة APL تلف حزمة lakefs_spec.",
+  "entry": "lakefs_spec_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lakefs-spec"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lakefs_spec"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lakefs_spec"
+}
